@@ -25,3 +25,5 @@ DOMAIN-SUFFIX,linux.sb
 DOMAIN-KEYWORD,sntp
 DOMAIN-KEYWORD,krill
 DOMAIN-KEYWORD,sealos
+DOMAIN-KEYWORD,servercontrolpanel
+DOMAIN-KEYWORD,customercontrolpanel
